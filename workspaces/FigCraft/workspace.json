@@ -1,0 +1,29 @@
+{
+  "friendly_name": "FigCraft",
+  "categories": [
+    "Graphics"
+  ],
+  "description": "User interface design and digital prototyping workspace.",
+  "cores": 4,
+  "memory": 8192,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "figcraft.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/figcraft:1.19.0",
+      "uncompressed_size_mb": 1582,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

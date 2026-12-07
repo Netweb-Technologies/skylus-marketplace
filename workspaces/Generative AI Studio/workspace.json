@@ -1,0 +1,30 @@
+{
+  "friendly_name": "Generative AI Studio",
+  "categories": [
+    "AI Tool",
+    "Development"
+  ],
+  "description": "Development environment for generative AI applications, model experimentation and inference.",
+  "cores": 8,
+  "memory": 32768,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "generative-ai.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/generative-ai:1.19.0",
+      "uncompressed_size_mb": 5502,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

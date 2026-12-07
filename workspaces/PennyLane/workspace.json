@@ -1,0 +1,31 @@
+{
+  "friendly_name": "PennyLane",
+  "categories": [
+    "Quantum Computing",
+    "AI Tool"
+  ],
+  "description": "Quantum machine learning and differentiable quantum programming environment.",
+  "cores": 4,
+  "memory": 8192,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "pennylane.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/pennylane:1.19.1",
+      "uncompressed_size_mb": 5124,
+      "available_tags": [
+        "1.19.0",
+        "1.19.1"
+      ]
+    }
+  ]
+}

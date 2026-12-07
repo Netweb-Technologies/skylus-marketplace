@@ -1,0 +1,29 @@
+{
+  "friendly_name": "Kdenlive",
+  "categories": [
+    "Multimedia"
+  ],
+  "description": "Non-linear video editing and multimedia production.",
+  "cores": 8,
+  "memory": 16384,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "kdenlive.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/kdenlive:1.19.0",
+      "uncompressed_size_mb": 1677,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "friendly_name": "HPC Developer Studio",
+  "categories": [
+    "HPC",
+    "Development"
+  ],
+  "description": "High-performance computing development environment for parallel programming and scientific applications.",
+  "cores": 8,
+  "memory": 16384,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "hpc-developer.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/hpc-developer:1.19.0",
+      "uncompressed_size_mb": 7924,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

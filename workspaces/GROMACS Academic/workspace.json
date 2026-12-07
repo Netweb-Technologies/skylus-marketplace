@@ -1,0 +1,30 @@
+{
+  "friendly_name": "GROMACS Academic",
+  "categories": [
+    "HPC",
+    "Life Sciences"
+  ],
+  "description": "Molecular dynamics simulation environment for academic research, biomolecular modelling and scientific computing.",
+  "cores": 8,
+  "memory": 16384,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "gromacs-academic.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/gromacs-academic:1.19.0",
+      "uncompressed_size_mb": 7334,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

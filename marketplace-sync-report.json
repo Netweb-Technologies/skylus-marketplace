@@ -1,0 +1,276 @@
+{
+  "mode": "apply",
+  "created": [
+    {
+      "application": "ai-foundation",
+      "image": "harbor.local/skylus-workspaces/ai-foundation:1.19.0",
+      "directory": "workspaces/AI Foundation",
+      "icon_source": "/usr/share/pixmaps/skylus-ai-foundation.svg"
+    },
+    {
+      "application": "anicraft",
+      "image": "harbor.local/skylus-workspaces/anicraft:1.19.0",
+      "directory": "workspaces/AniCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.anicraft.svg"
+    },
+    {
+      "application": "cadcraft",
+      "image": "harbor.local/skylus-workspaces/cadcraft:1.19.0",
+      "directory": "workspaces/CADCraft",
+      "icon_source": "/usr/share/icons/hicolor/512x512/apps/ai.storyteller.cadcraft.png"
+    },
+    {
+      "application": "calculix",
+      "image": "harbor.local/skylus-workspaces/calculix:1.19.0",
+      "directory": "workspaces/CalculiX",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
+    },
+    {
+      "application": "cirq",
+      "image": "harbor.local/skylus-workspaces/cirq:1.19.0",
+      "directory": "workspaces/Cirq",
+      "icon_source": "/usr/share/pixmaps/skylus-cirq.svg"
+    },
+    {
+      "application": "craft-anything",
+      "image": "harbor.local/skylus-workspaces/craft-anything:1.19.0",
+      "directory": "workspaces/Craft Anything",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.craft-anything.svg"
+    },
+    {
+      "application": "deckcraft",
+      "image": "harbor.local/skylus-workspaces/deckcraft:1.19.0",
+      "directory": "workspaces/DeckCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.deckcraft.svg"
+    },
+    {
+      "application": "deep-learning",
+      "image": "harbor.local/skylus-workspaces/deep-learning:1.19.0",
+      "directory": "workspaces/Deep Learning Studio",
+      "icon_source": "/usr/share/pixmaps/skylus-deep-learning.svg"
+    },
+    {
+      "application": "designcraft",
+      "image": "harbor.local/skylus-workspaces/designcraft:1.19.0",
+      "directory": "workspaces/DesignCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.designcraft.svg"
+    },
+    {
+      "application": "effectcraft",
+      "image": "harbor.local/skylus-workspaces/effectcraft:1.19.0",
+      "directory": "workspaces/EffectCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.effectcraft.svg"
+    },
+    {
+      "application": "figcraft",
+      "image": "harbor.local/skylus-workspaces/figcraft:1.19.0",
+      "directory": "workspaces/FigCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.figcraft.svg"
+    },
+    {
+      "application": "filmcraft",
+      "image": "harbor.local/skylus-workspaces/filmcraft:1.19.0",
+      "directory": "workspaces/FilmCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.filmcraft.svg"
+    },
+    {
+      "application": "generative-ai",
+      "image": "harbor.local/skylus-workspaces/generative-ai:1.19.0",
+      "directory": "workspaces/Generative AI Studio",
+      "icon_source": "/usr/share/pixmaps/skylus-generative-ai.svg"
+    },
+    {
+      "application": "gmsh",
+      "image": "harbor.local/skylus-workspaces/gmsh:1.19.0",
+      "directory": "workspaces/Gmsh",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "gridcraft",
+      "image": "harbor.local/skylus-workspaces/gridcraft:1.19.0",
+      "directory": "workspaces/GridCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.gridcraft.svg"
+    },
+    {
+      "application": "gromacs-academic",
+      "image": "harbor.local/skylus-workspaces/gromacs-academic:1.19.0",
+      "directory": "workspaces/GROMACS Academic",
+      "icon_source": "/usr/share/pixmaps/skylus-gromacs-academic.svg"
+    },
+    {
+      "application": "hpc-developer",
+      "image": "harbor.local/skylus-workspaces/hpc-developer:1.19.0",
+      "directory": "workspaces/HPC Developer Studio",
+      "icon_source": "/usr/share/pixmaps/skylus-hpc-developer.svg"
+    },
+    {
+      "application": "jupyter-gpu",
+      "image": "harbor.local/skylus-workspaces/jupyter-gpu:1.19.0",
+      "directory": "workspaces/Jupyter GPU",
+      "icon_source": "generated-placeholder"
+    },
+    {
+      "application": "kdenlive",
+      "image": "harbor.local/skylus-workspaces/kdenlive:1.19.0",
+      "directory": "workspaces/Kdenlive",
+      "icon_source": "/usr/share/icons/breeze/apps/48/kdenlive.svg"
+    },
+    {
+      "application": "kicad",
+      "image": "harbor.local/skylus-workspaces/kicad:1.19.0",
+      "directory": "workspaces/KiCad",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/pcbnew.svg"
+    },
+    {
+      "application": "krita",
+      "image": "harbor.local/skylus-workspaces/krita:1.19.0",
+      "directory": "workspaces/Krita",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
+    },
+    {
+      "application": "lightcraft",
+      "image": "harbor.local/skylus-workspaces/lightcraft:1.19.0",
+      "directory": "workspaces/LightCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.lightcraft.svg"
+    },
+    {
+      "application": "materialcraft",
+      "image": "harbor.local/skylus-workspaces/materialcraft:1.19.0",
+      "directory": "workspaces/MaterialCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.materialcraft.svg"
+    },
+    {
+      "application": "openfoam",
+      "image": "harbor.local/skylus-workspaces/openfoam:1.19.0",
+      "directory": "workspaces/OpenFOAM",
+      "icon_source": "/usr/share/pixmaps/skylus-openfoam.svg"
+    },
+    {
+      "application": "pdfcraft",
+      "image": "harbor.local/skylus-workspaces/pdfcraft:1.19.0",
+      "directory": "workspaces/PdfCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.pdfcraft.svg"
+    },
+    {
+      "application": "pennylane",
+      "image": "harbor.local/skylus-workspaces/pennylane:1.19.1",
+      "directory": "workspaces/PennyLane",
+      "icon_source": "/usr/share/pixmaps/skylus-pennylane.svg"
+    },
+    {
+      "application": "photocraft",
+      "image": "harbor.local/skylus-workspaces/photocraft:1.19.0",
+      "directory": "workspaces/PhotoCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.photocraft.svg"
+    },
+    {
+      "application": "qiskit",
+      "image": "harbor.local/skylus-workspaces/qiskit:1.19.3",
+      "directory": "workspaces/Qiskit",
+      "icon_source": "/usr/share/pixmaps/skylus-qiskit.svg"
+    },
+    {
+      "application": "soundcraft",
+      "image": "harbor.local/skylus-workspaces/soundcraft:1.19.0",
+      "directory": "workspaces/SoundCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.soundcraft.svg"
+    },
+    {
+      "application": "texturecraft",
+      "image": "harbor.local/skylus-workspaces/texturecraft:1.19.0",
+      "directory": "workspaces/TextureCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.texturecraft.svg"
+    },
+    {
+      "application": "vectorcraft",
+      "image": "harbor.local/skylus-workspaces/vectorcraft:1.19.0",
+      "directory": "workspaces/VectorCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.vectorcraft.svg"
+    },
+    {
+      "application": "wordcraft",
+      "image": "harbor.local/skylus-workspaces/wordcraft:1.19.0",
+      "directory": "workspaces/WordCraft",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.wordcraft.svg"
+    }
+  ],
+  "updated": [],
+  "existing": [
+    "almalinux-9-desktop",
+    "claude-code",
+    "noble-desktop-ai-dev",
+    "opensuse-15-desktop",
+    "ubuntu-noble-dind-rootless"
+  ],
+  "failed": [],
+  "unknown": [],
+  "fallback_icons": [
+    "jupyter-gpu"
+  ],
+  "changed_paths": [
+    "workspaces/AI Foundation/workspace.json",
+    "workspaces/AI Foundation/ai-foundation.svg",
+    "workspaces/AniCraft/workspace.json",
+    "workspaces/AniCraft/anicraft.svg",
+    "workspaces/CADCraft/workspace.json",
+    "workspaces/CADCraft/cadcraft.png",
+    "workspaces/CalculiX/workspace.json",
+    "workspaces/CalculiX/calculix.svg",
+    "workspaces/Cirq/workspace.json",
+    "workspaces/Cirq/cirq.svg",
+    "workspaces/Craft Anything/workspace.json",
+    "workspaces/Craft Anything/craft-anything.svg",
+    "workspaces/DeckCraft/workspace.json",
+    "workspaces/DeckCraft/deckcraft.svg",
+    "workspaces/Deep Learning Studio/workspace.json",
+    "workspaces/Deep Learning Studio/deep-learning.svg",
+    "workspaces/DesignCraft/workspace.json",
+    "workspaces/DesignCraft/designcraft.svg",
+    "workspaces/EffectCraft/workspace.json",
+    "workspaces/EffectCraft/effectcraft.svg",
+    "workspaces/FigCraft/workspace.json",
+    "workspaces/FigCraft/figcraft.svg",
+    "workspaces/FilmCraft/workspace.json",
+    "workspaces/FilmCraft/filmcraft.svg",
+    "workspaces/Generative AI Studio/workspace.json",
+    "workspaces/Generative AI Studio/generative-ai.svg",
+    "workspaces/Gmsh/workspace.json",
+    "workspaces/Gmsh/gmsh.svg",
+    "workspaces/GridCraft/workspace.json",
+    "workspaces/GridCraft/gridcraft.svg",
+    "workspaces/GROMACS Academic/workspace.json",
+    "workspaces/GROMACS Academic/gromacs-academic.svg",
+    "workspaces/HPC Developer Studio/workspace.json",
+    "workspaces/HPC Developer Studio/hpc-developer.svg",
+    "workspaces/Jupyter GPU/workspace.json",
+    "workspaces/Jupyter GPU/jupyter-gpu.svg",
+    "workspaces/Kdenlive/workspace.json",
+    "workspaces/Kdenlive/kdenlive.svg",
+    "workspaces/KiCad/workspace.json",
+    "workspaces/KiCad/kicad.svg",
+    "workspaces/Krita/workspace.json",
+    "workspaces/Krita/krita.svg",
+    "workspaces/LightCraft/workspace.json",
+    "workspaces/LightCraft/lightcraft.svg",
+    "workspaces/MaterialCraft/workspace.json",
+    "workspaces/MaterialCraft/materialcraft.svg",
+    "workspaces/OpenFOAM/workspace.json",
+    "workspaces/OpenFOAM/openfoam.svg",
+    "workspaces/PdfCraft/workspace.json",
+    "workspaces/PdfCraft/pdfcraft.svg",
+    "workspaces/PennyLane/workspace.json",
+    "workspaces/PennyLane/pennylane.svg",
+    "workspaces/PhotoCraft/workspace.json",
+    "workspaces/PhotoCraft/photocraft.svg",
+    "workspaces/Qiskit/workspace.json",
+    "workspaces/Qiskit/qiskit.svg",
+    "workspaces/SoundCraft/workspace.json",
+    "workspaces/SoundCraft/soundcraft.svg",
+    "workspaces/TextureCraft/workspace.json",
+    "workspaces/TextureCraft/texturecraft.svg",
+    "workspaces/VectorCraft/workspace.json",
+    "workspaces/VectorCraft/vectorcraft.svg",
+    "workspaces/WordCraft/workspace.json",
+    "workspaces/WordCraft/wordcraft.svg"
+  ]
+}

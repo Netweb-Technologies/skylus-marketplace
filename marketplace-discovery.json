@@ -1,0 +1,65 @@
+{
+  "already_registered": [
+    {
+      "name": "AlmaLinux 9",
+      "image": "harbor.local/skylus-workspaces/almalinux-9-desktop:1.19.0"
+    },
+    {
+      "name": "Claude Code",
+      "image": "harbor.local/skylus-workspaces/claude-code:1.19.0"
+    },
+    {
+      "name": "AI Dev Studio Ubuntu Noble",
+      "image": "harbor.local/skylus-workspaces/noble-desktop-ai-dev:1.19.0"
+    },
+    {
+      "name": "OpenSUSE Leap 15",
+      "image": "harbor.local/skylus-workspaces/opensuse-15-desktop:1.19.0"
+    },
+    {
+      "name": "Docker Rootless Ubuntu Noble",
+      "image": "harbor.local/skylus-workspaces/ubuntu-noble-dind-rootless:1.19.0"
+    }
+  ],
+  "needs_new_compatibility": [],
+  "new_workspaces": [
+    "harbor.local/skylus-workspaces/ai-foundation:1.19.0",
+    "harbor.local/skylus-workspaces/anicraft:1.19.0",
+    "harbor.local/skylus-workspaces/calculix:1.19.0",
+    "harbor.local/skylus-workspaces/cirq:1.19.0",
+    "harbor.local/skylus-workspaces/craft-anything:1.19.0",
+    "harbor.local/skylus-workspaces/deckcraft:1.19.0",
+    "harbor.local/skylus-workspaces/deep-learning:1.19.0",
+    "harbor.local/skylus-workspaces/designcraft:1.19.0",
+    "harbor.local/skylus-workspaces/effectcraft:1.19.0",
+    "harbor.local/skylus-workspaces/figcraft:1.19.0",
+    "harbor.local/skylus-workspaces/filmcraft:1.19.0",
+    "harbor.local/skylus-workspaces/generative-ai:1.19.0",
+    "harbor.local/skylus-workspaces/gmsh:1.19.0",
+    "harbor.local/skylus-workspaces/gridcraft:1.19.0",
+    "harbor.local/skylus-workspaces/gromacs-academic:1.19.0",
+    "harbor.local/skylus-workspaces/hpc-developer:1.19.0",
+    "harbor.local/skylus-workspaces/jupyter-gpu:1.19.0",
+    "harbor.local/skylus-workspaces/kicad:1.19.0",
+    "harbor.local/skylus-workspaces/krita:1.19.0",
+    "harbor.local/skylus-workspaces/lightcraft:1.19.0",
+    "harbor.local/skylus-workspaces/materialcraft:1.19.0",
+    "harbor.local/skylus-workspaces/openfoam:1.19.0",
+    "harbor.local/skylus-workspaces/pdfcraft:1.19.0",
+    "harbor.local/skylus-workspaces/pennylane:1.19.0",
+    "harbor.local/skylus-workspaces/photocraft:1.19.0",
+    "harbor.local/skylus-workspaces/qiskit:1.19.0",
+    "harbor.local/skylus-workspaces/soundcraft:1.19.0",
+    "harbor.local/skylus-workspaces/texturecraft:1.19.0",
+    "harbor.local/skylus-workspaces/vectorcraft:1.19.0",
+    "harbor.local/skylus-workspaces/wordcraft:1.19.0"
+  ],
+  "internal_images": [
+    "harbor.local/skylus-workspaces/core-cuda-jammy:1.19.0",
+    "harbor.local/skylus-workspaces/core-cuda-noble:1.19.0",
+    "harbor.local/skylus-workspaces/core-cuda-racoon:1.19.0"
+  ],
+  "registry_check_failed": [
+    "harbor.local/skylus-workspaces/cadcraft:1.19.0"
+  ]
+}

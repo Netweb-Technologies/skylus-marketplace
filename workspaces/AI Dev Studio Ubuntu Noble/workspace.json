@@ -1,5 +1,5 @@
 {
-  "friendly_name": "AI Dev Studio Ubuntu Jammy",
+  "friendly_name": "AI Dev Studio Ubuntu Noble",
   "image_src": "ai-dev-studio.png",
   "description": "Complete AI development desktop with Cursor IDE, Claude Code, Gemini, and Codex CLI tools for AI-powered coding",
   "cores": 2,

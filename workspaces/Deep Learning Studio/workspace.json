@@ -1,0 +1,30 @@
+{
+  "friendly_name": "Deep Learning Studio",
+  "categories": [
+    "AI Tool",
+    "Data Science"
+  ],
+  "description": "Deep learning development environment for neural network training and experimentation.",
+  "cores": 8,
+  "memory": 32768,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "deep-learning.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/deep-learning:1.19.0",
+      "uncompressed_size_mb": 5221,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "friendly_name": "Jupyter GPU",
+  "categories": [
+    "AI Tool",
+    "Data Science",
+    "Development"
+  ],
+  "description": "Interactive notebook environment for scientific computing, machine learning and GPU-enabled experimentation.",
+  "cores": 8,
+  "memory": 16384,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "jupyter-gpu.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/jupyter-gpu:1.19.0",
+      "uncompressed_size_mb": 7374,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

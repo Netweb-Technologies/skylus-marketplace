@@ -1,0 +1,29 @@
+{
+  "friendly_name": "GridCraft",
+  "categories": [
+    "Productivity"
+  ],
+  "description": "Spreadsheet editing and structured data workflows.",
+  "cores": 4,
+  "memory": 8192,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "gridcraft.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/gridcraft:1.19.0",
+      "uncompressed_size_mb": 1518,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

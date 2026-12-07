@@ -1,0 +1,32 @@
+{
+  "friendly_name": "Qiskit",
+  "categories": [
+    "Quantum Computing",
+    "Development"
+  ],
+  "description": "Quantum computing development environment for designing quantum circuits, simulation and algorithm research.",
+  "cores": 4,
+  "memory": 8192,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "qiskit.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/qiskit:1.19.3",
+      "uncompressed_size_mb": 3950,
+      "available_tags": [
+        "1.19.0",
+        "1.19.1",
+        "1.19.3"
+      ]
+    }
+  ]
+}
