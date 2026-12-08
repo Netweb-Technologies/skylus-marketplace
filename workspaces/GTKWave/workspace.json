@@ -9,7 +9,7 @@
   "memory": 8192,
   "gpu_count": 0,
   "require_gpu": false,
-  "image_src": "gtkwave.svg",
+  "image_src": "GTKWave_logo.png",
   "cpu_allocation_method": "Inherit",
   "docker_registry": "https://harbor.local/",
   "enabled": true,

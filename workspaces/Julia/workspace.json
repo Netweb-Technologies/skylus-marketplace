@@ -8,7 +8,7 @@
   "memory": 8192,
   "gpu_count": 0,
   "require_gpu": false,
-  "image_src": "julia.svg",
+  "image_src": "julia.png",
   "cpu_allocation_method": "Inherit",
   "docker_registry": "https://harbor.local/",
   "enabled": true,
