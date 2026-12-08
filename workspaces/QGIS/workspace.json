@@ -1,0 +1,29 @@
+{
+  "friendly_name": "QGIS",
+  "categories": [
+    "Geospatial"
+  ],
+  "description": "Geospatial analysis, cartography and geographic information systems.",
+  "cores": 4,
+  "memory": 8192,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "qgis.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/qgis:1.19.0",
+      "uncompressed_size_mb": 2100,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

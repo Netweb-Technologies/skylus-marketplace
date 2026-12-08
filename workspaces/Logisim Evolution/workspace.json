@@ -1,0 +1,30 @@
+{
+  "friendly_name": "Logisim Evolution",
+  "categories": [
+    "Electronics",
+    "Semiconductor"
+  ],
+  "description": "Digital logic design, simulation and education.",
+  "cores": 4,
+  "memory": 8192,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "logisim-evolution.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/logisim-evolution:1.19.0",
+      "uncompressed_size_mb": 1580,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

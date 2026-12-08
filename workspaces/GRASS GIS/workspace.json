@@ -1,0 +1,29 @@
+{
+  "friendly_name": "GRASS GIS",
+  "categories": [
+    "Geospatial"
+  ],
+  "description": "Raster and vector geospatial data processing and spatial modelling.",
+  "cores": 4,
+  "memory": 8192,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "grass-gis.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/grass-gis:1.19.0",
+      "uncompressed_size_mb": 1537,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "friendly_name": "SU2",
+  "categories": [
+    "Engineering",
+    "HPC"
+  ],
+  "description": "Computational fluid dynamics and aerodynamic design optimization.",
+  "cores": 8,
+  "memory": 16384,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "su2.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/su2:1.19.0",
+      "uncompressed_size_mb": 1624,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

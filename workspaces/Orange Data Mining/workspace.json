@@ -1,0 +1,29 @@
+{
+  "friendly_name": "Orange Data Mining",
+  "categories": [
+    "Data Science"
+  ],
+  "description": "Visual machine learning and interactive data exploration.",
+  "cores": 4,
+  "memory": 8192,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "orange.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/orange:1.19.0",
+      "uncompressed_size_mb": 2014,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

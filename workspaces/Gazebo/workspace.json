@@ -1,0 +1,30 @@
+{
+  "friendly_name": "Gazebo",
+  "categories": [
+    "Robotics",
+    "Engineering"
+  ],
+  "description": "Robotics, sensor and physics simulation platform.",
+  "cores": 8,
+  "memory": 16384,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "gazebo.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/gazebo:1.19.0",
+      "uncompressed_size_mb": 2807,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

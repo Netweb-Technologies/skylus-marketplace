@@ -1,0 +1,29 @@
+{
+  "friendly_name": "AutoDock Vina",
+  "categories": [
+    "Life Sciences"
+  ],
+  "description": "Molecular docking and computational drug discovery research.",
+  "cores": 4,
+  "memory": 8192,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "autodock-vina.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/autodock-vina:1.19.0",
+      "uncompressed_size_mb": 1453,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

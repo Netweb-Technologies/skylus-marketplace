@@ -1,0 +1,30 @@
+{
+  "friendly_name": "KLayout",
+  "categories": [
+    "Electronics",
+    "Semiconductor"
+  ],
+  "description": "Integrated circuit layout viewing, editing and verification.",
+  "cores": 4,
+  "memory": 8192,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "klayout.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/klayout:1.19.0",
+      "uncompressed_size_mb": 1534,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

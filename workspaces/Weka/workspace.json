@@ -1,0 +1,29 @@
+{
+  "friendly_name": "Weka",
+  "categories": [
+    "Data Science"
+  ],
+  "description": "Machine learning experimentation and data mining.",
+  "cores": 4,
+  "memory": 8192,
+  "gpu_count": 0,
+  "require_gpu": false,
+  "image_src": "weka.svg",
+  "cpu_allocation_method": "Inherit",
+  "docker_registry": "https://harbor.local/",
+  "enabled": true,
+  "image_type": "Container",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "harbor.local/skylus-workspaces/weka:1.19.0",
+      "uncompressed_size_mb": 1528,
+      "available_tags": [
+        "1.19.0"
+      ]
+    }
+  ]
+}

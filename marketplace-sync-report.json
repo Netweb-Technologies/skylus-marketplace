@@ -2,275 +2,353 @@
   "mode": "apply",
   "created": [
     {
-      "application": "ai-foundation",
-      "image": "harbor.local/skylus-workspaces/ai-foundation:1.19.0",
-      "directory": "workspaces/AI Foundation",
-      "icon_source": "/usr/share/pixmaps/skylus-ai-foundation.svg"
-    },
-    {
-      "application": "anicraft",
-      "image": "harbor.local/skylus-workspaces/anicraft:1.19.0",
-      "directory": "workspaces/AniCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.anicraft.svg"
-    },
-    {
-      "application": "cadcraft",
-      "image": "harbor.local/skylus-workspaces/cadcraft:1.19.0",
-      "directory": "workspaces/CADCraft",
-      "icon_source": "/usr/share/icons/hicolor/512x512/apps/ai.storyteller.cadcraft.png"
-    },
-    {
-      "application": "calculix",
-      "image": "harbor.local/skylus-workspaces/calculix:1.19.0",
-      "directory": "workspaces/CalculiX",
-      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
-    },
-    {
-      "application": "cirq",
-      "image": "harbor.local/skylus-workspaces/cirq:1.19.0",
-      "directory": "workspaces/Cirq",
-      "icon_source": "/usr/share/pixmaps/skylus-cirq.svg"
-    },
-    {
-      "application": "craft-anything",
-      "image": "harbor.local/skylus-workspaces/craft-anything:1.19.0",
-      "directory": "workspaces/Craft Anything",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.craft-anything.svg"
-    },
-    {
-      "application": "deckcraft",
-      "image": "harbor.local/skylus-workspaces/deckcraft:1.19.0",
-      "directory": "workspaces/DeckCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.deckcraft.svg"
-    },
-    {
-      "application": "deep-learning",
-      "image": "harbor.local/skylus-workspaces/deep-learning:1.19.0",
-      "directory": "workspaces/Deep Learning Studio",
-      "icon_source": "/usr/share/pixmaps/skylus-deep-learning.svg"
-    },
-    {
-      "application": "designcraft",
-      "image": "harbor.local/skylus-workspaces/designcraft:1.19.0",
-      "directory": "workspaces/DesignCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.designcraft.svg"
-    },
-    {
-      "application": "effectcraft",
-      "image": "harbor.local/skylus-workspaces/effectcraft:1.19.0",
-      "directory": "workspaces/EffectCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.effectcraft.svg"
-    },
-    {
-      "application": "figcraft",
-      "image": "harbor.local/skylus-workspaces/figcraft:1.19.0",
-      "directory": "workspaces/FigCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.figcraft.svg"
-    },
-    {
-      "application": "filmcraft",
-      "image": "harbor.local/skylus-workspaces/filmcraft:1.19.0",
-      "directory": "workspaces/FilmCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.filmcraft.svg"
-    },
-    {
-      "application": "generative-ai",
-      "image": "harbor.local/skylus-workspaces/generative-ai:1.19.0",
-      "directory": "workspaces/Generative AI Studio",
-      "icon_source": "/usr/share/pixmaps/skylus-generative-ai.svg"
-    },
-    {
-      "application": "gmsh",
-      "image": "harbor.local/skylus-workspaces/gmsh:1.19.0",
-      "directory": "workspaces/Gmsh",
+      "application": "autodock-vina",
+      "image": "harbor.local/skylus-workspaces/autodock-vina:1.19.0",
+      "directory": "workspaces/AutoDock Vina",
       "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
     },
     {
-      "application": "gridcraft",
-      "image": "harbor.local/skylus-workspaces/gridcraft:1.19.0",
-      "directory": "workspaces/GridCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.gridcraft.svg"
-    },
-    {
-      "application": "gromacs-academic",
-      "image": "harbor.local/skylus-workspaces/gromacs-academic:1.19.0",
-      "directory": "workspaces/GROMACS Academic",
-      "icon_source": "/usr/share/pixmaps/skylus-gromacs-academic.svg"
-    },
-    {
-      "application": "hpc-developer",
-      "image": "harbor.local/skylus-workspaces/hpc-developer:1.19.0",
-      "directory": "workspaces/HPC Developer Studio",
-      "icon_source": "/usr/share/pixmaps/skylus-hpc-developer.svg"
-    },
-    {
-      "application": "jupyter-gpu",
-      "image": "harbor.local/skylus-workspaces/jupyter-gpu:1.19.0",
-      "directory": "workspaces/Jupyter GPU",
-      "icon_source": "generated-placeholder"
-    },
-    {
-      "application": "kdenlive",
-      "image": "harbor.local/skylus-workspaces/kdenlive:1.19.0",
-      "directory": "workspaces/Kdenlive",
-      "icon_source": "/usr/share/icons/breeze/apps/48/kdenlive.svg"
-    },
-    {
-      "application": "kicad",
-      "image": "harbor.local/skylus-workspaces/kicad:1.19.0",
-      "directory": "workspaces/KiCad",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/pcbnew.svg"
-    },
-    {
-      "application": "krita",
-      "image": "harbor.local/skylus-workspaces/krita:1.19.0",
-      "directory": "workspaces/Krita",
+      "application": "autopsy",
+      "image": "harbor.local/skylus-workspaces/autopsy:1.19.0",
+      "directory": "workspaces/Autopsy",
       "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
     },
     {
-      "application": "lightcraft",
-      "image": "harbor.local/skylus-workspaces/lightcraft:1.19.0",
-      "directory": "workspaces/LightCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.lightcraft.svg"
+      "application": "cellprofiler",
+      "image": "harbor.local/skylus-workspaces/cellprofiler:1.19.0",
+      "directory": "workspaces/CellProfiler",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
     },
     {
-      "application": "materialcraft",
-      "image": "harbor.local/skylus-workspaces/materialcraft:1.19.0",
-      "directory": "workspaces/MaterialCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.materialcraft.svg"
+      "application": "freecad",
+      "image": "harbor.local/skylus-workspaces/freecad:1.19.0",
+      "directory": "workspaces/FreeCAD",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
     },
     {
-      "application": "openfoam",
-      "image": "harbor.local/skylus-workspaces/openfoam:1.19.0",
-      "directory": "workspaces/OpenFOAM",
-      "icon_source": "/usr/share/pixmaps/skylus-openfoam.svg"
+      "application": "gazebo",
+      "image": "harbor.local/skylus-workspaces/gazebo:1.19.0",
+      "directory": "workspaces/Gazebo",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
     },
     {
-      "application": "pdfcraft",
-      "image": "harbor.local/skylus-workspaces/pdfcraft:1.19.0",
-      "directory": "workspaces/PdfCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.pdfcraft.svg"
+      "application": "ghidra",
+      "image": "harbor.local/skylus-workspaces/ghidra:1.19.0",
+      "directory": "workspaces/Ghidra",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
     },
     {
-      "application": "pennylane",
-      "image": "harbor.local/skylus-workspaces/pennylane:1.19.1",
-      "directory": "workspaces/PennyLane",
-      "icon_source": "/usr/share/pixmaps/skylus-pennylane.svg"
+      "application": "godot",
+      "image": "harbor.local/skylus-workspaces/godot:1.19.0",
+      "directory": "workspaces/Godot Engine",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
     },
     {
-      "application": "photocraft",
-      "image": "harbor.local/skylus-workspaces/photocraft:1.19.0",
-      "directory": "workspaces/PhotoCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.photocraft.svg"
+      "application": "grass-gis",
+      "image": "harbor.local/skylus-workspaces/grass-gis:1.19.0",
+      "directory": "workspaces/GRASS GIS",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
     },
     {
-      "application": "qiskit",
-      "image": "harbor.local/skylus-workspaces/qiskit:1.19.3",
-      "directory": "workspaces/Qiskit",
-      "icon_source": "/usr/share/pixmaps/skylus-qiskit.svg"
+      "application": "gtkwave",
+      "image": "harbor.local/skylus-workspaces/gtkwave:1.19.0",
+      "directory": "workspaces/GTKWave",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
     },
     {
-      "application": "soundcraft",
-      "image": "harbor.local/skylus-workspaces/soundcraft:1.19.0",
-      "directory": "workspaces/SoundCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.soundcraft.svg"
+      "application": "igv",
+      "image": "harbor.local/skylus-workspaces/igv:1.19.0",
+      "directory": "workspaces/IGV",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
     },
     {
-      "application": "texturecraft",
-      "image": "harbor.local/skylus-workspaces/texturecraft:1.19.0",
-      "directory": "workspaces/TextureCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.texturecraft.svg"
+      "application": "imagej",
+      "image": "harbor.local/skylus-workspaces/imagej:1.19.0",
+      "directory": "workspaces/ImageJ",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
     },
     {
-      "application": "vectorcraft",
-      "image": "harbor.local/skylus-workspaces/vectorcraft:1.19.0",
-      "directory": "workspaces/VectorCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.vectorcraft.svg"
+      "application": "itksnap",
+      "image": "harbor.local/skylus-workspaces/itksnap:1.19.0",
+      "directory": "workspaces/ITK-SNAP",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
     },
     {
-      "application": "wordcraft",
-      "image": "harbor.local/skylus-workspaces/wordcraft:1.19.0",
-      "directory": "workspaces/WordCraft",
-      "icon_source": "/usr/share/icons/hicolor/scalable/apps/ai.storyteller.wordcraft.svg"
+      "application": "julia",
+      "image": "harbor.local/skylus-workspaces/julia:1.19.0",
+      "directory": "workspaces/Julia",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "klayout",
+      "image": "harbor.local/skylus-workspaces/klayout:1.19.0",
+      "directory": "workspaces/KLayout",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
+    },
+    {
+      "application": "logisim-evolution",
+      "image": "harbor.local/skylus-workspaces/logisim-evolution:1.19.0",
+      "directory": "workspaces/Logisim Evolution",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "magic-vlsi",
+      "image": "harbor.local/skylus-workspaces/magic-vlsi:1.19.0",
+      "directory": "workspaces/Magic VLSI",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
+    },
+    {
+      "application": "mujoco",
+      "image": "harbor.local/skylus-workspaces/mujoco:1.19.0",
+      "directory": "workspaces/MuJoCo",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
+    },
+    {
+      "application": "napari",
+      "image": "harbor.local/skylus-workspaces/napari:1.19.0",
+      "directory": "workspaces/napari",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "ngspice",
+      "image": "harbor.local/skylus-workspaces/ngspice:1.19.0",
+      "directory": "workspaces/Ngspice",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
+    },
+    {
+      "application": "octave",
+      "image": "harbor.local/skylus-workspaces/octave:1.19.0",
+      "directory": "workspaces/GNU Octave",
+      "icon_source": "/usr/share/icons/hicolor/scalable/apps/octave.svg"
+    },
+    {
+      "application": "openmm",
+      "image": "harbor.local/skylus-workspaces/openmm:1.19.0",
+      "directory": "workspaces/OpenMM",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "openmodelica",
+      "image": "harbor.local/skylus-workspaces/openmodelica:1.19.0",
+      "directory": "workspaces/OpenModelica",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "orange",
+      "image": "harbor.local/skylus-workspaces/orange:1.19.0",
+      "directory": "workspaces/Orange Data Mining",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
+    },
+    {
+      "application": "owasp-zap",
+      "image": "harbor.local/skylus-workspaces/owasp-zap:1.19.0",
+      "directory": "workspaces/OWASP ZAP",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
+    },
+    {
+      "application": "pymol",
+      "image": "harbor.local/skylus-workspaces/pymol:1.19.0",
+      "directory": "workspaces/PyMOL",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "qgis",
+      "image": "harbor.local/skylus-workspaces/qgis:1.19.0",
+      "directory": "workspaces/QGIS",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "ros2",
+      "image": "harbor.local/skylus-workspaces/ros2:1.19.0",
+      "directory": "workspaces/ROS 2",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
+    },
+    {
+      "application": "rviz",
+      "image": "harbor.local/skylus-workspaces/rviz:1.19.0",
+      "directory": "workspaces/RViz",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "saga-gis",
+      "image": "harbor.local/skylus-workspaces/saga-gis:1.19.0",
+      "directory": "workspaces/SAGA GIS",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
+    },
+    {
+      "application": "scilab",
+      "image": "harbor.local/skylus-workspaces/scilab:1.19.0",
+      "directory": "workspaces/Scilab",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "su2",
+      "image": "harbor.local/skylus-workspaces/su2:1.19.0",
+      "directory": "workspaces/SU2",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
+    },
+    {
+      "application": "verilator",
+      "image": "harbor.local/skylus-workspaces/verilator:1.19.0",
+      "directory": "workspaces/Verilator",
+      "icon_source": "/usr/share/icons/Humanity/categories/24/applications-science.svg"
+    },
+    {
+      "application": "volatility3",
+      "image": "harbor.local/skylus-workspaces/volatility3:1.19.0",
+      "directory": "workspaces/Volatility 3",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "weka",
+      "image": "harbor.local/skylus-workspaces/weka:1.19.0",
+      "directory": "workspaces/Weka",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "wireshark",
+      "image": "harbor.local/skylus-workspaces/wireshark:1.19.0",
+      "directory": "workspaces/Wireshark",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "xschem",
+      "image": "harbor.local/skylus-workspaces/xschem:1.19.0",
+      "directory": "workspaces/Xschem",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "yara",
+      "image": "harbor.local/skylus-workspaces/yara:1.19.0",
+      "directory": "workspaces/YARA",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
+    },
+    {
+      "application": "yosys",
+      "image": "harbor.local/skylus-workspaces/yosys:1.19.0",
+      "directory": "workspaces/Yosys",
+      "icon_source": "/usr/share/icons/Humanity/categories/48/applications-science.svg"
     }
   ],
   "updated": [],
   "existing": [
+    "ai-foundation",
     "almalinux-9-desktop",
+    "anicraft",
+    "cadcraft",
+    "calculix",
+    "cirq",
     "claude-code",
+    "craft-anything",
+    "deckcraft",
+    "deep-learning",
+    "designcraft",
+    "effectcraft",
+    "figcraft",
+    "filmcraft",
+    "generative-ai",
+    "gmsh",
+    "gridcraft",
+    "gromacs-academic",
+    "hpc-developer",
+    "jupyter-gpu",
+    "kdenlive",
+    "kicad",
+    "krita",
+    "lightcraft",
+    "materialcraft",
     "noble-desktop-ai-dev",
+    "openfoam",
     "opensuse-15-desktop",
-    "ubuntu-noble-dind-rootless"
+    "pdfcraft",
+    "pennylane",
+    "photocraft",
+    "qiskit",
+    "soundcraft",
+    "texturecraft",
+    "ubuntu-noble-dind-rootless",
+    "vectorcraft",
+    "wordcraft"
   ],
   "failed": [],
   "unknown": [],
-  "fallback_icons": [
-    "jupyter-gpu"
-  ],
+  "fallback_icons": [],
   "changed_paths": [
-    "workspaces/AI Foundation/workspace.json",
-    "workspaces/AI Foundation/ai-foundation.svg",
-    "workspaces/AniCraft/workspace.json",
-    "workspaces/AniCraft/anicraft.svg",
-    "workspaces/CADCraft/workspace.json",
-    "workspaces/CADCraft/cadcraft.png",
-    "workspaces/CalculiX/workspace.json",
-    "workspaces/CalculiX/calculix.svg",
-    "workspaces/Cirq/workspace.json",
-    "workspaces/Cirq/cirq.svg",
-    "workspaces/Craft Anything/workspace.json",
-    "workspaces/Craft Anything/craft-anything.svg",
-    "workspaces/DeckCraft/workspace.json",
-    "workspaces/DeckCraft/deckcraft.svg",
-    "workspaces/Deep Learning Studio/workspace.json",
-    "workspaces/Deep Learning Studio/deep-learning.svg",
-    "workspaces/DesignCraft/workspace.json",
-    "workspaces/DesignCraft/designcraft.svg",
-    "workspaces/EffectCraft/workspace.json",
-    "workspaces/EffectCraft/effectcraft.svg",
-    "workspaces/FigCraft/workspace.json",
-    "workspaces/FigCraft/figcraft.svg",
-    "workspaces/FilmCraft/workspace.json",
-    "workspaces/FilmCraft/filmcraft.svg",
-    "workspaces/Generative AI Studio/workspace.json",
-    "workspaces/Generative AI Studio/generative-ai.svg",
-    "workspaces/Gmsh/workspace.json",
-    "workspaces/Gmsh/gmsh.svg",
-    "workspaces/GridCraft/workspace.json",
-    "workspaces/GridCraft/gridcraft.svg",
-    "workspaces/GROMACS Academic/workspace.json",
-    "workspaces/GROMACS Academic/gromacs-academic.svg",
-    "workspaces/HPC Developer Studio/workspace.json",
-    "workspaces/HPC Developer Studio/hpc-developer.svg",
-    "workspaces/Jupyter GPU/workspace.json",
-    "workspaces/Jupyter GPU/jupyter-gpu.svg",
-    "workspaces/Kdenlive/workspace.json",
-    "workspaces/Kdenlive/kdenlive.svg",
-    "workspaces/KiCad/workspace.json",
-    "workspaces/KiCad/kicad.svg",
-    "workspaces/Krita/workspace.json",
-    "workspaces/Krita/krita.svg",
-    "workspaces/LightCraft/workspace.json",
-    "workspaces/LightCraft/lightcraft.svg",
-    "workspaces/MaterialCraft/workspace.json",
-    "workspaces/MaterialCraft/materialcraft.svg",
-    "workspaces/OpenFOAM/workspace.json",
-    "workspaces/OpenFOAM/openfoam.svg",
-    "workspaces/PdfCraft/workspace.json",
-    "workspaces/PdfCraft/pdfcraft.svg",
-    "workspaces/PennyLane/workspace.json",
-    "workspaces/PennyLane/pennylane.svg",
-    "workspaces/PhotoCraft/workspace.json",
-    "workspaces/PhotoCraft/photocraft.svg",
-    "workspaces/Qiskit/workspace.json",
-    "workspaces/Qiskit/qiskit.svg",
-    "workspaces/SoundCraft/workspace.json",
-    "workspaces/SoundCraft/soundcraft.svg",
-    "workspaces/TextureCraft/workspace.json",
-    "workspaces/TextureCraft/texturecraft.svg",
-    "workspaces/VectorCraft/workspace.json",
-    "workspaces/VectorCraft/vectorcraft.svg",
-    "workspaces/WordCraft/workspace.json",
-    "workspaces/WordCraft/wordcraft.svg"
+    "workspaces/AutoDock Vina/workspace.json",
+    "workspaces/AutoDock Vina/autodock-vina.svg",
+    "workspaces/Autopsy/workspace.json",
+    "workspaces/Autopsy/autopsy.svg",
+    "workspaces/CellProfiler/workspace.json",
+    "workspaces/CellProfiler/cellprofiler.svg",
+    "workspaces/FreeCAD/workspace.json",
+    "workspaces/FreeCAD/freecad.svg",
+    "workspaces/Gazebo/workspace.json",
+    "workspaces/Gazebo/gazebo.svg",
+    "workspaces/Ghidra/workspace.json",
+    "workspaces/Ghidra/ghidra.svg",
+    "workspaces/Godot Engine/workspace.json",
+    "workspaces/Godot Engine/godot.svg",
+    "workspaces/GRASS GIS/workspace.json",
+    "workspaces/GRASS GIS/grass-gis.svg",
+    "workspaces/GTKWave/workspace.json",
+    "workspaces/GTKWave/gtkwave.svg",
+    "workspaces/IGV/workspace.json",
+    "workspaces/IGV/igv.svg",
+    "workspaces/ImageJ/workspace.json",
+    "workspaces/ImageJ/imagej.svg",
+    "workspaces/ITK-SNAP/workspace.json",
+    "workspaces/ITK-SNAP/itksnap.svg",
+    "workspaces/Julia/workspace.json",
+    "workspaces/Julia/julia.svg",
+    "workspaces/KLayout/workspace.json",
+    "workspaces/KLayout/klayout.svg",
+    "workspaces/Logisim Evolution/workspace.json",
+    "workspaces/Logisim Evolution/logisim-evolution.svg",
+    "workspaces/Magic VLSI/workspace.json",
+    "workspaces/Magic VLSI/magic-vlsi.svg",
+    "workspaces/MuJoCo/workspace.json",
+    "workspaces/MuJoCo/mujoco.svg",
+    "workspaces/napari/workspace.json",
+    "workspaces/napari/napari.svg",
+    "workspaces/Ngspice/workspace.json",
+    "workspaces/Ngspice/ngspice.svg",
+    "workspaces/GNU Octave/workspace.json",
+    "workspaces/GNU Octave/octave.svg",
+    "workspaces/OpenMM/workspace.json",
+    "workspaces/OpenMM/openmm.svg",
+    "workspaces/OpenModelica/workspace.json",
+    "workspaces/OpenModelica/openmodelica.svg",
+    "workspaces/Orange Data Mining/workspace.json",
+    "workspaces/Orange Data Mining/orange.svg",
+    "workspaces/OWASP ZAP/workspace.json",
+    "workspaces/OWASP ZAP/owasp-zap.svg",
+    "workspaces/PyMOL/workspace.json",
+    "workspaces/PyMOL/pymol.svg",
+    "workspaces/QGIS/workspace.json",
+    "workspaces/QGIS/qgis.svg",
+    "workspaces/ROS 2/workspace.json",
+    "workspaces/ROS 2/ros2.svg",
+    "workspaces/RViz/workspace.json",
+    "workspaces/RViz/rviz.svg",
+    "workspaces/SAGA GIS/workspace.json",
+    "workspaces/SAGA GIS/saga-gis.svg",
+    "workspaces/Scilab/workspace.json",
+    "workspaces/Scilab/scilab.svg",
+    "workspaces/SU2/workspace.json",
+    "workspaces/SU2/su2.svg",
+    "workspaces/Verilator/workspace.json",
+    "workspaces/Verilator/verilator.svg",
+    "workspaces/Volatility 3/workspace.json",
+    "workspaces/Volatility 3/volatility3.svg",
+    "workspaces/Weka/workspace.json",
+    "workspaces/Weka/weka.svg",
+    "workspaces/Wireshark/workspace.json",
+    "workspaces/Wireshark/wireshark.svg",
+    "workspaces/Xschem/workspace.json",
+    "workspaces/Xschem/xschem.svg",
+    "workspaces/YARA/workspace.json",
+    "workspaces/YARA/yara.svg",
+    "workspaces/Yosys/workspace.json",
+    "workspaces/Yosys/yosys.svg"
   ]
 }
